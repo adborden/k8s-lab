@@ -11,7 +11,7 @@ helmCharts:
     repo: oci://ghcr.io/immich-app/immich-charts
     releaseName: immich
     namespace: immich
-    version: 0.13.4
+    version: 0.14.0
     valuesInline:
       controllers:
         main:
