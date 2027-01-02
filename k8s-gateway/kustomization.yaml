@@ -7,10 +7,12 @@ namespace: kube-system
 helmCharts:
   - name: k8s-gateway
     includeCRDs: true
-    repo: oci://codeberg.org/k8s-gateway/charts
+    repo: oci://codefloe.com/k8s-gateway/charts
     releaseName: k8s-gateway
     version: 4.0.1
     valuesInline:
+      image:
+        repository: codefloe.com/k8s-gateway/k8s_gateway
       servers:
         - zones:
             - zone: .
